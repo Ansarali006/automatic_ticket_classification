@@ -1,0 +1,10 @@
+tensorflow
+datasets
+google-generativeai
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
+streamlit
